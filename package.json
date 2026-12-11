@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-probability-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Probability and counting for the Thanawiya statistics chapter, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
